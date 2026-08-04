@@ -26,8 +26,8 @@ source /opt/intel/oneapi/setvars.sh
 ## Build and test
 
 ```bash
-git clone https://github.com/2002WYT/pardisodemo.git
-cd pardisodemo
+git clone https://github.com/2002WYT/mkl-pardiso-minimal-example.git
+cd mkl-pardiso-minimal-example
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ctest --test-dir build --output-on-failure
